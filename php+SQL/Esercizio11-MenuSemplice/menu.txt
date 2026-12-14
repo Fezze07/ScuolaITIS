@@ -1,0 +1,14 @@
+Spaghetti alla carbonara#12.50
+Pizza Margherita#10.00
+Lasagna al forno#14.00
+Risotto ai funghi#13.50
+Bistecca alla fiorentina#25.00
+Insalata mista#5.00
+Penne all'arrabbiata#11.00
+Gnocchi al pesto#11.50
+Bruschetta al pomodoro#4.50
+Calamari fritti#9.00
+Carpaccio di manzo#13.00
+Minestrone di verdure#7.50
+Ossobuco alla milanese#24.00
+Vitello tonnato#15.00

@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="EsercizioSocketUPD3_Client" type="Application" factoryName="Application" singleton="false">
+    <option name="MAIN_CLASS_NAME" value="SocketUDP.EsercizioSocketUPD3_Client" />
+    <module name="Esercizio3" />
+    <option name="PROGRAM_PARAMETERS" value="a a ciaomondo! 1 1" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

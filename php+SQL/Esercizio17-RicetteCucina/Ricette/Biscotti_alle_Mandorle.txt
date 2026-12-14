@@ -1,0 +1,8 @@
+Farina#250
+Zucchero#100
+Burro#80
+Mandorle#80
+Uova#1
+Miele#20
+Sale#1
+Vaniglia#1

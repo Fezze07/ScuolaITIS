@@ -1,0 +1,11 @@
+1#Problema con la connessione internet
+2#Schermo del computer non si accende
+3#Installazione software antivirus
+4#Ripristino dati cancellati per errore
+5#Configurazione email aziendale
+6#Aggiornamento sistema operativo
+7#Problema con la stampante di rete
+8#Assistenza per il backup dei dati
+9#Errore durante l'installazione di Microsoft Office
+10#Verifica della velocitÃ  della connessione
+11#non funziona nulla

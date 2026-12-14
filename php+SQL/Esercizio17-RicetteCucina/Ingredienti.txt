@@ -1,0 +1,16 @@
+Farina#0.5
+Zucchero#0.2
+Sale#0.05
+Burro#0.3
+Latte#0.25
+Uova#0.1
+Lievito#0.02
+Olio d'oliva#0.1
+Panna#0.2
+Cacao#0.15
+Miele#0.1
+Acqua#0.4
+Vaniglia#0.01
+Mandorle#0.2
+Cioccolato#0.25
+Caramelle#0.25

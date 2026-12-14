@@ -1,0 +1,14 @@
+Farina#100
+Zucchero#3
+Sale#1
+Burro#5
+Latte#250
+Uova#3
+Lievito#1
+Olio d'oliva#5
+Panna#250
+Cacao#300
+Miele#5
+Acqua#100
+Vaniglia#1
+Cioccolato#3000

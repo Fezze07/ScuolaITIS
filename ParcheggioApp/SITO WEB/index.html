@@ -1,0 +1,76 @@
+<!-- INDEX.HTML-->
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ParkingLife - La sosta in totale sicurezza!</title>
+  <meta name="description" content="Prenota, gestisci e trova parcheggi in modo smart con ParkingLife! 🚗 Parcheggia senza stress.">
+  <meta name="google-site-verification" content="2aIG9545kSRwGTxUB2PyUUVKF8nQA_bgVdFaZl9XgLk" />
+  <link rel="canonical" href="https://parkinglife.free.nf/" />
+  <meta name="robots" content="index, follow" />
+
+   <!-- Font  -->
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600&display=swap" rel="stylesheet">
+  <!-- CSS -->
+  <link rel="stylesheet" href="CSS/1_STILI.css">
+</head>
+
+<body>
+  <main id="base">
+    <header class="header">
+      <div class="header-left">
+        <img src="IMMAGINI/logo.png" alt="Logo ParkingLife" class="logo" />
+        <div>
+          <h1>ParkingLife</h1>
+          <p>La sosta in vera e totale sicurezza!</p>
+        </div>
+      </div>
+      <div class="header-right">
+        <span id="orologio">--:--:--</span>
+      </div>
+    </header>
+    
+    <!-- Menu orizzontale dei pulsanti -->
+      <div class="menu-wrapper">
+        <nav class="menu-orizzontale">
+          <button class="voce-menu" id="menuPrenota">PRENOTA</button>
+          <button class="voce-menu" id="menuVerifica">VERIFICA DISPONIBILITA</button>
+        </nav>
+      </div>
+
+   <div class="layout-container">
+      <!-- Centro -->
+      <div id="Centro">
+        <div id="titolo" class="titolo-centrale"></div> 
+        <div id="boxCentrale"><!-- uso il PHP qui--></div>
+      </div>
+
+      <!-- Menu utente destra -->
+      <div class="user-panel">
+        <img src="IMMAGINI/foto_fezze.jpg" alt="Profilo" class="foto-profilo-utente">
+        <button>Accedi</button>
+        <button>Registrati</button>
+      </div>
+    </div>
+  </main>
+
+    <!-- Popup CHI SIAMO -->
+    <div id="popupChiSiamo" class="modal">
+        <div class="modal-content">
+          <span class="close">&times;</span>
+          <img src="IMMAGINI/foto_fezze.jpg" alt="Foto Federico">
+          <p>
+            Applicazione sviluppata da <span class="evidenziato">Federico Cisera</span>.<br>
+            Gestione parcheggio smart, semplice e veloce!<br>
+            Supporto al cliente sempre disponibile!<br><br>
+            Contatti: <span class="evidenziato">ciserafezze@gmail.com</span>
+          </p>
+        </div>
+      </div>
+  </main>
+
+  <script type="module" src="JS/menuIniziale.js"></script>
+</body>
+</html>

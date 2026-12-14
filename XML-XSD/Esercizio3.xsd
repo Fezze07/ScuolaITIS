@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="ospedale">
+        <xs:complexType>
+            <xs:all>
+                <!-- Reparti -->
+                <xs:element name="reparti">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <!-- Reparto -->
+                            <xs:element name="reparto" maxOccurs="unbounded" minOccurs="1">
+                                <xs:complexType>
+                                    <xs:all>
+                                        <!-- Nome -->
+                                        <xs:element name="nome">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:minLength value="1"></xs:minLength>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <!-- Piano -->
+                                        <xs:element name="piano">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:integer">
+                                                    <xs:minInclusive value="0"></xs:minInclusive>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <!-- Specializzazione -->
+                                        <xs:element name="specializzazione">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:minLength value="1"></xs:minLength>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <!-- Stanze -->
+                                        <xs:element name="stanze">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <!-- Stanza -->
+                                                    <xs:element name="stanza" maxOccurs="unbounded" minOccurs="1">
+                                                        <xs:complexType>
+                                                            <xs:all>
+                                                                <!-- Numero -->
+                                                                <xs:element name="numero">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:integer">
+                                                                            <xs:minInclusive value="0"></xs:minInclusive>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <!-- Posti -->
+                                                                <xs:element name="posti">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:integer">
+                                                                            <xs:minInclusive value="0"></xs:minInclusive>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <!-- Tipologia -->
+                                                                <xs:element name="tipologia">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:enumeration value="Degenza"></xs:enumeration>
+                                                                            <xs:enumeration value="Intensiva"></xs:enumeration>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                            </xs:all>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                </xs:sequence>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:all>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <!-- Pazienti -->
+                <xs:element name="pazienti">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <!-- Paziente -->
+                            <xs:element name="paziente" maxOccurs="unbounded" minOccurs="1">
+                                <xs:complexType>
+                                    <xs:all>
+                                        <!-- Nome -->
+                                        <xs:element name="nome">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:minLength value="1"></xs:minLength>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <!-- Cognome -->
+                                        <xs:element name="cognome">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:minLength value="1"></xs:minLength>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <!-- Codice Fiscale -->
+                                        <xs:element name="codice_fiscale">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:length value="16"></xs:length>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <!-- Data Nascita -->
+                                        <xs:element name="data_nascita" type="xs:date"></xs:element>
+                                        <!-- Reparto Assegnato -->
+                                        <xs:element name="reparto_assegnato">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:minLength value="1"></xs:minLength>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <!-- Cartella Clinica -->
+                                        <xs:element name="cartella_clinica">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <!-- Voce -->
+                                                    <xs:element name="voce" maxOccurs="unbounded" minOccurs="0">
+                                                        <xs:complexType>
+                                                            <xs:all>
+                                                                <!-- Data -->
+                                                                <xs:element name="data" type="xs:date"></xs:element>
+                                                                <!-- Descrizione -->
+                                                                <xs:element name="descrizione">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:minLength value="1"></xs:minLength>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <!-- Esito -->
+                                                                <xs:element name="esito">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:enumeration value="Positivo"></xs:enumeration>
+                                                                            <xs:enumeration value="Negativo"></xs:enumeration>
+                                                                            <xs:enumeration value="In attesa"></xs:enumeration>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                            </xs:all>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                </xs:sequence>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:all>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <!-- Medici -->
+                <xs:element name="medici">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <!-- Medico -->
+                            <xs:element name="medico" maxOccurs="unbounded" minOccurs="1">
+                                <xs:complexType>
+                                    <xs:all>
+                                        <!-- Nome -->
+                                        <xs:element name="nome">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:minLength value="1"></xs:minLength>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <!-- Cognome -->
+                                        <xs:element name="cognome">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:minLength value="1"></xs:minLength>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <!-- Specializzazione -->
+                                        <xs:element name="specializzazione">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:minLength value="1"></xs:minLength>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <!-- Email -->
+                                        <xs:element name="email">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:pattern value="([a-zA-Z0-9])+@([a-zA-Z])+\.([a-zA-Z])+"></xs:pattern>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                    </xs:all>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:all>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

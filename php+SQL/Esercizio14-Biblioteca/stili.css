@@ -1,0 +1,59 @@
+/*
+Cisera Federico 5DIT - 05/11/2025
+Gestione Biblioteca
+Pagina Stili CSS
+*/
+
+body {
+    background-color: gray;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: black;
+}
+
+form {
+    width: 300px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 15px;
+    border: 1px solid darkgray;
+    border-radius: 5px;
+}
+
+label {
+    margin-bottom: 3px;
+    display: inline-block;
+    font-weight: bold;
+    color: black;
+}
+
+div {
+    margin-bottom: 5px;
+    align-items: center;
+    gap: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="submit"] {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type="checkbox"] {
+    display: inline-block;
+    margin-right: 5px;
+}
+
+input[type="submit"] {
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+}

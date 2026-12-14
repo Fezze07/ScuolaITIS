@@ -1,0 +1,8 @@
+Farina#150
+Zucchero#30
+Sale#1
+Latte#250
+Uova#2
+Burro#30
+Lievito#8
+Vaniglia#1

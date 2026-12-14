@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="reteBiblioteche">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="biblioteca">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <!-- ID -->
+                            <xs:element name="id">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:pattern value="[A-Z][0-9]{3}"></xs:pattern>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- CITTA -->
+                            <xs:element name="citta">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:minLength value="1"></xs:minLength>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- NOME -->
+                            <xs:element name="nome" minOccurs="1">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:minLength value="1"></xs:minLength>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- INDIRIZZO -->
+                            <xs:element name="indirizzo">
+                                <xs:complexType>
+                                    <xs:all>
+                                        <!-- VIA -->
+                                        <xs:element name="via">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:minLength value="1"></xs:minLength>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <!-- CAP -->
+                                        <xs:element name="cap">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:integer">
+                                                    <xs:minInclusive value="00001"></xs:minInclusive>
+                                                    <xs:maxInclusive value="99999"></xs:maxInclusive>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <!-- NUMERO CIVICO -->
+                                        <xs:element name="numeroCivico" type="xs:integer"></xs:element>
+                                    </xs:all>
+                                </xs:complexType>
+                            </xs:element>
+                            <!-- CATALOGO -->
+                            <xs:element name="catalogo">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="libro" minOccurs="1" maxOccurs="unbounded">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <!-- TITOLO -->
+                                                    <xs:element name="titolo" minOccurs="1">
+                                                        <xs:simpleType>
+                                                            <xs:restriction base="xs:string">
+                                                                <xs:minLength value="1"></xs:minLength>
+                                                            </xs:restriction>
+                                                        </xs:simpleType>
+                                                    </xs:element>
+                                                    <!-- AUTORE -->
+                                                    <xs:element name="autore" minOccurs="1" maxOccurs="unbounded">
+                                                        <xs:complexType>
+                                                            <xs:all>
+                                                                <!-- NOME -->
+                                                                <xs:element name="nome" minOccurs="1">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:minLength value="1"></xs:minLength>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <!-- NAZIONALITA -->
+                                                                <xs:element name="nazionalita">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:minLength value="1"></xs:minLength>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                            </xs:all>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                    <!-- ANNO PUBBLICAZIONE -->
+                                                    <xs:element name="annoPubblicazione">
+                                                        <xs:simpleType>
+                                                            <xs:restriction base="xs:integer">
+                                                                <xs:minInclusive value="1500"></xs:minInclusive>
+                                                                <xs:maxInclusive value="2025"></xs:maxInclusive>
+                                                            </xs:restriction>
+                                                        </xs:simpleType>
+                                                    </xs:element>
+                                                    <!-- ISBN -->
+                                                    <xs:element name="isbn" minOccurs="1">
+                                                        <xs:simpleType>
+                                                            <xs:restriction base="xs:string">
+                                                                <xs:pattern value="978-[0-9]{10}"></xs:pattern>
+                                                            </xs:restriction>
+                                                        </xs:simpleType>
+                                                    </xs:element>
+
+                                                </xs:sequence>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                            <!-- PERSONALE -->
+                            <xs:element name="personale">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="dipendente" type="xs:string" minOccurs="1" maxOccurs="unbounded"></xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                            <!-- SERVIZIO -->
+                            <xs:element name="servizio">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:enumeration value="Prestito"></xs:enumeration>
+                                        <xs:enumeration value="Consultazione"></xs:enumeration>
+                                        <xs:enumeration value="Wi-Fi"></xs:enumeration>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="prenotazioni">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="prenotazione" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:all>
+                            <!-- ID -->
+                            <xs:element name="id" type="xs:string"></xs:element>
+                            <!-- PASSEGGERO -->
+                            <xs:element name="passeggero">
+                                <xs:complexType>
+                                    <xs:all>
+                                        <!-- NOME -->
+                                        <xs:element name="nome">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:minLength value="1"></xs:minLength>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <!-- COGNOME -->
+                                        <xs:element name="cognome">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:minLength value="1"></xs:minLength>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                    </xs:all>
+                                </xs:complexType>
+                            </xs:element>
+                            <!-- DATA NASCITA -->
+                            <xs:element name="dataNascita" type="xs:date"></xs:element>
+                            <!-- DOCUMENTO -->
+                            <xs:element name="documento">
+                                <xs:complexType>
+                                    <xs:all>
+                                        <!-- TIPO -->
+                                        <xs:element name="tipo">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:enumeration value="passaporto"></xs:enumeration>
+                                                    <xs:enumeration value="cartaID"></xs:enumeration>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <!-- NUMERO -->
+                                        <xs:element name="numero">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:integer">
+                                                    <xs:minInclusive value="0"></xs:minInclusive>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                    </xs:all>
+                                </xs:complexType>
+                            </xs:element>
+                            <!-- VOLO -->
+                            <xs:element name="volo">
+                                <xs:complexType>
+                                    <xs:all>
+                                        <!-- CODICE -->
+                                        <xs:element name="codice">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:pattern value="[A-Z]{2}[0-9]{4}"></xs:pattern>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <!-- PARTENZA -->
+                                        <xs:element name="partenza">
+                                            <xs:complexType>
+                                                <xs:all>
+                                                    <!-- CITTA-->
+                                                    <xs:element name="citta">
+                                                        <xs:simpleType>
+                                                            <xs:restriction base="xs:string">
+                                                                <xs:minLength value="1"></xs:minLength>
+                                                            </xs:restriction>
+                                                        </xs:simpleType>
+                                                    </xs:element>
+                                                    <!-- ORA-->
+                                                    <xs:element name="ora">
+                                                        <xs:simpleType>
+                                                            <xs:restriction base="xs:string">
+                                                                <xs:pattern value="([01][0-9]|2[0-3]):[0-5][0-9]"></xs:pattern>
+                                                            </xs:restriction>
+                                                        </xs:simpleType>
+                                                    </xs:element>
+                                                </xs:all>
+                                            </xs:complexType>
+                                        </xs:element>
+                                        <!-- ARRIVO -->
+                                        <xs:element name="arrivo">
+                                            <xs:complexType>
+                                                <xs:all>
+                                                    <!-- CITTA-->
+                                                    <xs:element name="citta">
+                                                        <xs:simpleType>
+                                                            <xs:restriction base="xs:string">
+                                                                <xs:minLength value="1"></xs:minLength>
+                                                            </xs:restriction>
+                                                        </xs:simpleType>
+                                                    </xs:element>
+                                                    <!-- ORA-->
+                                                    <xs:element name="ora">
+                                                        <xs:simpleType>
+                                                            <xs:restriction base="xs:string">
+                                                                <xs:pattern value="([01][0-9]|2[0-3]):[0-5][0-9]"></xs:pattern>
+                                                            </xs:restriction>
+                                                        </xs:simpleType>
+                                                    </xs:element>
+                                                </xs:all>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:all>
+                                </xs:complexType>
+                            </xs:element>
+                            <!-- COMPAGNIA -->
+                            <xs:element name="compagnia">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:enumeration value="Economy"></xs:enumeration>
+                                        <xs:enumeration value="Premium"></xs:enumeration>
+                                        <xs:enumeration value="Business"></xs:enumeration>
+                                        <xs:enumeration value="First"></xs:enumeration>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- PREZZO -->
+                            <xs:element name="prezzo">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:double">
+                                        <xs:minInclusive value="0"></xs:minInclusive>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+
+                        </xs:all>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

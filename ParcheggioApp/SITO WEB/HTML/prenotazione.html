@@ -1,0 +1,55 @@
+<!-- PRENOTAZIONE.HTML -->
+<!-- MODULO DI PRENOTAZIONE -->
+
+<!-- PARTE 1 -->
+<div id="prenotazioneStep1" class="prenotazione_step">
+  <h2 class="titolo_step">Step 1: Seleziona date e orari + scegli posto</h2>
+
+  <div id="progressBar">
+    <div class="progress_step_indicator active">1</div>
+    <div class="progress_step_indicator">2</div>
+    <div class="progress_step_indicator">3</div>
+  </div>
+
+  <div class="container_orari_posto">
+    <div class="form_orari">
+      <label class="label_orario">Data Arrivo:
+        <input type="date" id="dataArrivo">
+      </label>
+      <label class="label_orario">Ora Arrivo:
+        <input type="time" id="oraArrivo">
+      </label>
+      <label class="label_orario">Data Partenza:
+        <input type="date" id="dataPartenza">
+      </label>
+      <label class="label_orario">Ora Partenza:
+        <input type="time" id="oraPartenza">
+      </label>
+    </div>
+
+    <div id="grigliaPrenotazione"></div>
+  </div>
+
+  <button id="nextStep1" class="bottone_prenotazione" disabled>Avanti</button>
+</div>
+
+<!-- PARTE 2 -->
+<div id="prenotazioneStep2" class="prenotazione_step" style="display:none;">
+  <h2 class="titolo_step">Step 2: Inserisci i tuoi dati</h2>
+  <p>Placeholder per nome, cognome, targa, tipo veicolo...</p>
+  <button id="prevStep2" class="bottone_prenotazione">Indietro</button>
+  <button id="nextStep2" class="bottone_prenotazione">Avanti</button>
+</div>
+
+<!-- PARTE 3 -->
+<div id="prenotazioneStep3" class="prenotazione_step" style="display:none;">
+  <h2 class="titolo_step">Step 3: Pagamento</h2>
+  <p>Placeholder per dettagli pagamento...</p>
+  <button id="prevStep3" class="bottone_prenotazione">Indietro</button>
+  <button id="confermaPrenotazione" class="bottone_prenotazione">Conferma Prenotazione</button>
+</div>
+
+<!-- COSTO -->
+<div id="costoDisplay">
+  Costo attuale del posto: <span id="costoPosto">0</span> euro
+</div>

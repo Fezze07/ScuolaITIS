@@ -1,0 +1,9 @@
+Farina#0g
+Zucchero#120
+Burro#100
+Uova#3
+Cioccolato#150
+Cacao#10
+Latte#120
+Lievito#10
+Sale#2

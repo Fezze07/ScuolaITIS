@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="EsercizioSocketUPD3_Server" type="Application" factoryName="Application" singleton="false">
+    <option name="MAIN_CLASS_NAME" value="SocketUDP.EsercizioSocketUPD3_Server" />
+    <module name="Esercizio3" />
+    <option name="PROGRAM_PARAMETERS" value="user password testo k 1" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

@@ -1,0 +1,12 @@
+Indice 1
+Nome : giocattolo
+Quantita : 100
+Prezzo : 267.0
+Descrizione : francesco
+
+Indice 2
+Nome : cars
+Quantita : 3
+Prezzo : 20.0
+Descrizione : che costino poco
+

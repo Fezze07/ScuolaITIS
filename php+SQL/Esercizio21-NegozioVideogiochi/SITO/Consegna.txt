@@ -1,0 +1,41 @@
+CISERA FEDERICO 5DIT 07/01/2026
+Si richiede di realizzare un software gestionale per un negozio di videogiochi che permetta di gestire diverse tipologie di prodotti in vendita: 
+-   videogiochi fisici
+-   videogiochi digitali
+-   accessori per console. 
+Il sistema deve tenere traccia dell'inventario del negozio e permettere operazioni di vendita e riordino.
+Ogni prodotto presente nel negozio è identificato univocamente da:
+    un codice a barre
+    un nome commerciale
+    un prezzo di vendita
+    una quantità disponibile in magazzino.
+I videogiochi fisici hanno :
+    una piattaforma di destinazione (PlayStation, Xbox, Nintendo Switch)
+    un genere (azione, avventura, sport); 
+    richiedono uno sconto del dieci percento sul prezzo se la quantità supera le cinque unità. 
+I videogiochi digitali includono informazioni su:
+    - dimensione del download in gigabyte
+    - piattaforma digitale di distribuzione (Steam, Epic Games, PlayStation Store)
+    - per questi prodotti lo sconto si applica solo se la quantità supera le dieci unità ed è del cinque percento
+Gli accessori sono caratterizzati dal:
+    - tipo (controller, cuffie, tastiera)
+    - dalla compatibilità con le diverse console
+    - non prevedono sconti automatici.
+Quando un cliente acquista un prodotto, il sistema deve: 
+    - decrementare la quantità disponibile
+    - calcolare il totale da pagare
+    - applicando eventuali sconti
+    - visualizzare tutti i prodotti attualmente disponibili in magazzino, ossia quelli con quantità superiore a zero, 
+    - ottenere un riepilogo del valore totale dell'inventario.
+Il negoziante può: 
+    - aggiungere nuovi prodotti specificandone la tipologia
+    - rimuovere prodotti esistenti
+    - cercare articoli anche inserendo solo una parte della denominazione
+    - registrare una vendita 
+    - visualizzare l'inventario disponibile
+    - calcolare il valore totale del magazzino
+    - salvare i dati o caricarli. 
+Il gestionale deve: 
+    - salvare periodicamente tutti i dati dei prodotti su un supporto permanente in formato testuale
+    - deve essere in grado di recuperare i dati precedentemente salvati all'avvio.
+Il programma deve gestire correttamente situazioni anomale
